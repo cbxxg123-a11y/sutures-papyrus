@@ -1,0 +1,20 @@
+{
+  "frozen": {
+    "benchmark.py": "c85707a912d641b1b8b99d4d0a7eb0265ea227fb236ebb31ac91b9e9fb0e8579",
+    "curves.py": "3fa87734ba678d9500bb5f5e1ae801629d8d3be4fea757840b5586bb359e36ca",
+    "mask.py": "8a76816ddc53a6ea5b7b0896584189a6158d96be34d346e032e46e105cb70dbc",
+    "span.py": "350560eeb81de49900426e6e62766204d6f27bbe5a7c29284cbc9036ed2e8ea6",
+    "traces.py": "e44b568d2dc9cd491d963d1d56713d77705e4a3f50c8644af04b7fdf2302549b",
+    "test_gap.py": "a6933ddd79272684a8c43af50fd4823edb7c0dde685ee7c6d0c96fbc3a909fa4",
+    "fetch.py": "3a4a80ad79d1156fe13c91c44540356c7e5a77328d495345b042c37a582342f0"
+  },
+  "dev": "All 8 s1a cubes, many iterations",
+  "test": "All 8 s3 and 15 s5 cubes, held out by scroll",
+  "version": 1,
+  "primary": "Mean per-path Euclidean distance between 31 internal equal-relative-arc probes for a central 96-voxel gap. Compare joint with tuned_ends. Macro-average cubes within each scroll, then macro-average the two held-out scrolls. Positive requires lower separate means for BOTH withheld scrolls, AND at least 5% reduction in the two-scroll macro mean. No test tuning.",
+  "tail": "Track p95 of per-gap maximum at sampled nodes and frequency above 12 voxels. Geometric diagnostics only. A lower error does not prove correct sheet membership.",
+  "secondary": "48 and 144 nominal arc voxels as separate strata. 96 again with a random half of all supports withheld. Every method solves every scored gap. Neither probes nor multiple gaps from a trace count as independent replicates. Report per cube and losses. Half mask uses within-cube random order, seed 20261226, and never uses the evaluated trace.",
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "scipy": "1.15.3"
+}

@@ -1,0 +1,8 @@
+nml/
+results/
+work/
+__pycache__/
+*.nml
+*.npz
+*.pyc
+.venv/
